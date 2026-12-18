@@ -172,5 +172,3 @@ Errors use RFC 7807 `application/problem+json`:
 ```
 Unexpected server errors return `500` with no detail. The cause is only written to the server log.
 
-## Not implemented yet
-The domain model in the design phase also covers cart, wishlist, reviews, coupons, payments, shipping and recommendations. None of those endpoints exist in this POC.

@@ -52,7 +52,3 @@ The image is a rendering of the real `dotnet test` console output (not a live te
 | `GetAndCancel_OtherUsersOrder_ThrowsNotFound` | Users cannot read or cancel someone else's order. |
 | `List_ReturnsOnlyCallersOrders` | Order history is scoped to the caller. |
 
-## Not covered yet
-- Controllers, JWT middleware and role authorization (HTTP-level and integration tests).
-- Behaviour against a real PostgreSQL database (the InMemory provider does not enforce relational constraints or concurrency).
-- Concurrent stock updates.

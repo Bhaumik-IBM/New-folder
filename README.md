@@ -4,6 +4,8 @@
 
 Implemented: **Auth** (register/login → JWT), **Catalog** (search/filter/sort/page, get, admin create), **Orders** (place, list, get, cancel).
 
+> **Built with IBM Bob.** The requirements, DDD model, code, tests, run-time fixes and documentation in this repository were produced by IBM Bob working as an agent in the IDE. See **[docs/BOB_USAGE.md](docs/BOB_USAGE.md)** for the workflow, the prompts used, what Bob did on its own, and the problems it found and fixed by running the code.
+
 ## Run
 
 Prerequisites: .NET 10 SDK and a running PostgreSQL server. The database does not need to exist; it is created on first start.
@@ -54,9 +56,11 @@ Tests are unit tests over the services using the EF Core InMemory provider (no d
 
 Test list and coverage notes: **[docs/TESTING.md](docs/TESTING.md)**
 
-## POC limitations
+## Documentation
 
-- Schema via `EnsureCreated` (no migrations); dev only.
-- No payment, tax, coupons, shipping, cart, reviews yet.
-- Stock decrement is not concurrency-safe under parallel orders (add a `xmin` row-version token or an atomic `UPDATE ... WHERE stock >= n`).
-- No rate limiting / refresh tokens; HTTP on localhost only — terminate TLS in front for any real deployment.
+| Document | Contents |
+|----------|----------|
+| [docs/BOB_USAGE.md](docs/BOB_USAGE.md) | How IBM Bob was used to build this project |
+| [docs/API.md](docs/API.md) | Endpoint reference with examples |
+| [docs/TESTING.md](docs/TESTING.md) | Unit tests and the latest run |
+| [docs/BookStore-Project-Summary.docx](docs/BookStore-Project-Summary.docx) | Word summary of the whole project |
